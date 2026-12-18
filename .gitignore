@@ -1,0 +1,4 @@
+*.pth
+archive/
+__pycache__/
+*.lnk
